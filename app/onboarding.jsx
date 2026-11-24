@@ -20,7 +20,7 @@ function Welcome() {
         <div><p className="eyebrow">Less lost. More at home.</p>
           <h2>Your city.<br />Your pace.<br />Your people.</h2>
           <p>From finding a room to finding your favourite dosa — MoveMate helps you settle into Chennai, one good choice at a time.</p>
-          <Action href="/account">Find my city →</Action>
+          <Action href="/plan">Plan my Bengaluru move →</Action>
           <p className="small">A thoughtful demo for settling into Chennai.</p>
         </div>
       </section>
@@ -31,6 +31,7 @@ function Welcome() {
           ['Velachery', 'Connected city living'], ['Guindy', 'Closer to your workday'], ['T. Nagar', 'Culture around every corner'],
         ].map(([name, note]) => <div key={name}><dt>{name}</dt><dd>{note}</dd></div>)}</dl>
         <Action href="/home">Explore the sample journey</Action>
+        <div className="actions"><Action href="/account">Chennai guided demo</Action></div>
       </section>
     </div>
     <section className="welcome-highlights">

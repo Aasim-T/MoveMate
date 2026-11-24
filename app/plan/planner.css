@@ -1,0 +1,58 @@
+.plan-page { max-width: 1120px; }
+.plan-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.plan-heading { margin: 30px 0 22px; }
+.plan-form { display: grid; gap: 18px; }
+.plan-fields, .plan-option-group { display: grid; gap: 20px; min-width: 0; padding: 0; margin: 0; border: 0; }
+.plan-option-group { gap: 6px; }
+.plan-input { display: grid; gap: 8px; min-width: 0; }
+.plan-input label, .plan-option-group legend { font-size: .875rem; font-weight: 620; }
+.plan-input input, .plan-input select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--page);
+  color: var(--ink);
+  font: inherit;
+}
+.plan-input [aria-invalid="true"] { border-color: var(--red); }
+.plan-option-group legend { margin-bottom: 6px; }
+.plan-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.plan-options label {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: .875rem;
+}
+.plan-options label:has(input:checked) { background: var(--sage); border-color: var(--forest); }
+.plan-options input { width: 16px; height: 16px; margin: 0; accent-color: var(--forest); }
+.plan-form .plan-field-error { color: var(--red); font-size: .875rem; }
+.plan-form > p, .plan-form > .actions { margin: 0; }
+.plan-form button:disabled { opacity: .65; cursor: not-allowed; }
+.plan-results { display: grid; gap: 24px; margin-top: 24px; }
+.plan-results .hero h1 { margin: 0 0 10px; }
+.plan-results .hero .button { margin-top: 16px; }
+.plan-jump { gap: 8px; }
+.plan-section { display: grid; gap: 16px; scroll-margin-top: 16px; }
+.plan-card { height: 100%; scroll-margin-top: 16px; }
+.plan-card h3 { margin-top: 8px; overflow-wrap: anywhere; }
+.plan-card .plan-location, .plan-location-list li { display: flex; gap: 8px; }
+.plan-location svg, .plan-location-list svg { width: 18px; height: 18px; }
+.plan-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; font-size: .875rem; }
+.plan-links:empty { display: none; }
+.plan-location-list { display: grid; gap: 12px; padding: 0; list-style: none; }
+.plan-location-list p { margin-top: 4px; }
+.plan-location-list a, .plan-tasks a { display: inline-block; margin-top: 4px; }
+.plan-tasks { display: grid; gap: 10px; padding-left: 18px; color: var(--muted); font-size: .875rem; line-height: 1.45; }
+.plan-tasks a { display: block; color: var(--ink); }
+@media (max-width: 700px) {
+  .plan-header .brand { font-size: 1.125rem; }
+  .plan-header .button { padding-inline: 12px; }
+  .plan-heading { margin-top: 22px; }
+}

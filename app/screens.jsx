@@ -47,6 +47,7 @@ function Home({ persona, profile, go }) {
       </div>}>
       <Action href={go('for-you')}>See my recommendations →</Action>
     </Hero>
+    <div className="actions"><Action href="/plan">Plan a Bengaluru move</Action></div>
     <h2 className="section-title">What do you need today?</h2>
     <div className="grid shortcuts">
       {navigation.filter(({ shortcut }) => shortcut).map(({ id, shortcut, Icon }) => <Link className="panel" href={go(id)} key={id}>
